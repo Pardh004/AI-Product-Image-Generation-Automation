@@ -67,3 +67,10 @@ No live API keys are included in this repository. Never commit Cloudflare, Gemin
 The complete n8n workflow connects form input, AI-powered prompt generation, image generation, file conversion, and Google Drive automation into a single end-to-end pipeline.
 
 ![AI Image Generation N8N Workflow](AI%20Image%20Generation%20N8N%20Workflow.jpeg)
+
+
+## Generated Output
+
+Below is a sample product image generated through the automated workflow using the AI-enhanced product photography prompt and FLUX.1 Schnell.
+
+![Generated Product Image](generated-product-image.jpeg)
