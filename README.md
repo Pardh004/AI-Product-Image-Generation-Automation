@@ -61,6 +61,9 @@ This project helped me understand AI workflow orchestration, prompt engineering,
 
 No live API keys are included in this repository. Never commit Cloudflare, Gemini, Google, or other API secrets to a public repository.
 
-## Screenshots
 
-Add workflow and generated-output screenshots to the `screenshots/` folder.
+## Workflow Architecture
+
+The complete n8n workflow connects form input, AI-powered prompt generation, image generation, file conversion, and Google Drive automation into a single end-to-end pipeline.
+
+![AI Image Generation N8N Workflow](AI%20Image%20Generation%20N8N%20Workflow.jpeg)
