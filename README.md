@@ -73,4 +73,4 @@ The complete n8n workflow connects form input, AI-powered prompt generation, ima
 
 Below is a sample product image generated through the automated workflow using the AI-enhanced product photography prompt and FLUX.1 Schnell.
 
-![Generated Product Image](generated-product-image.jpeg)
+![Generated Product Image](generated-product-image.jpeg.jpg)
